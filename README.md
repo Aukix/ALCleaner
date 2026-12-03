@@ -72,3 +72,7 @@ src/shared/    Jaetut tyypit
 install.cmd    Asennus työpöytäsovellukseksi
 uninstall.cmd  Poisto
 ```
+
+## Lisenssi
+
+[MIT](LICENSE) © 2026 Aulis Lamminmäki

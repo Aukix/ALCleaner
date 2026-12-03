@@ -4,8 +4,8 @@
   "version": "1.0.0",
   "description": "ALCleaner - Windows-puhdistus- ja optimointityökalu",
   "main": "out/main/index.js",
-  "author": "ALCleaner",
-  "license": "UNLICENSED",
+  "author": "Aulis Lamminmäki",
+  "license": "MIT",
   "private": true,
   "type": "commonjs",
   "scripts": {
