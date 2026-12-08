@@ -12,7 +12,20 @@
 
 ## Asennus
 
+### Helpoin tapa: valmis asennusohjelma
+
+1. Lataa **`ALCleaner-Setup-x.y.z.exe`** [uusimmasta julkaisusta](https://github.com/Aukix/ALCleaner/releases/latest).
+2. Aja se. Asennus ei vaadi järjestelmänvalvojan oikeuksia ja luo pikakuvakkeen työpöydälle ja Käynnistä-valikkoon.
+
+> **Windows SmartScreen:** asennusohjelmaa ei ole allekirjoitettu maksullisella koodinallekirjoitusvarmenteella, joten Windows voi näyttää ilmoituksen *"Windows suojasi tietokonettasi"*. Valitse **Lisätietoja → Suorita silti**.
+
+**Poisto:** Asetukset → Sovellukset → ALCleaner → Poista.
+
+### Vaihtoehto: rakenna lähdekoodista (`install.cmd`)
+
 **Vaatimukset:** Windows 10 tai 11 ja internetyhteys asennuksen ajaksi. Node.js:ää ei tarvitse asentaa itse.
+
+> Käytä vain yhtä asennustapaa kerrallaan, koska molemmat asentavat sovelluksen samaan kansioon.
 
 1. Lataa koodi: **Code → Download ZIP** ja pura se, tai kloonaa repositorio:
    ```powershell
@@ -62,7 +75,7 @@ npm install
 npm run dev        # kehitystila (hot reload)
 npm run typecheck  # TypeScript-tarkistus
 npm run pack       # pakattu sovellus kansioon release/win-unpacked
-npm run dist       # NSIS-asennusohjelma kansioon release/
+npm run dist       # asennusohjelma release/ALCleaner-Setup-<versio>.exe
 ```
 
 ```

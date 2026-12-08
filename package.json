@@ -34,7 +34,13 @@
     },
     "nsis": {
       "oneClick": false,
-      "allowToChangeInstallationDirectory": true
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": "always",
+      "createStartMenuShortcut": true,
+      "shortcutName": "ALCleaner",
+      "artifactName": "ALCleaner-Setup-${version}.exe",
+      "uninstallDisplayName": "ALCleaner"
     }
   },
   "dependencies": {
