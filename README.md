@@ -12,7 +12,7 @@
 
 ## Asennus
 
-**Vaatimukset:** Windows 10/11 ja [Node.js](https://nodejs.org) 20 tai uudempi.
+**Vaatimukset:** Windows 10 tai 11 ja internetyhteys asennuksen ajaksi. Node.js:ää ei tarvitse asentaa itse.
 
 1. Lataa koodi: **Code → Download ZIP** ja pura se, tai kloonaa repositorio:
    ```powershell
@@ -21,6 +21,7 @@
 2. Kaksoisnapsauta kansiossa tiedostoa **`install.cmd`**.
 
 Asennusskripti
+- lataa tarvittaessa Node.js:n (uusin LTS-versio nodejs.org:sta, SHA-256-tarkistettuna) kansioon `.tools\node`. Sitä käytetään vain rakentamiseen, eikä sitä asenneta järjestelmään. Jos koneella on jo Node.js 20.19 tai uudempi, käytetään sitä.
 - asentaa riippuvuudet ja rakentaa sovelluksen,
 - asentaa sen kansioon `%LOCALAPPDATA%\Programs\ALCleaner` (järjestelmänvalvojan oikeuksia ei tarvita),
 - luo pikakuvakkeen **työpöydälle** ja **Käynnistä-valikkoon**,
@@ -70,6 +71,7 @@ src/preload/   Turvallinen IPC-silta (window.api)
 src/renderer/  React-käyttöliittymä (sivut, komponentit, tyylit)
 src/shared/    Jaetut tyypit
 install.cmd    Asennus työpöytäsovellukseksi
+scripts/       get-node.ps1: kannettavan Node.js:n lataus asennusta varten
 uninstall.cmd  Poisto
 ```
 
